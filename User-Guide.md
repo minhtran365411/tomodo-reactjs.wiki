@@ -62,7 +62,7 @@ _Setting the work time and break time_
 ![image](https://github.com/minhtran365411/tomodo-reactjs/assets/60108497/d5ab5784-538b-430b-a1ca-c8aa59fcd2bf)
 _Count down in work mode_
 ![image](https://github.com/minhtran365411/tomodo-reactjs/assets/60108497/ad747161-aadf-400e-9545-33a53e3bc926)
-_Pause/Play button and different lo-fi music video (and set work time to 1min to demonstrate to you_
+_Pause/Play button and different lo-fi music video (I set work time to 1min to demonstrate to you)_
 ![image](https://github.com/minhtran365411/tomodo-reactjs/assets/60108497/9c8bbc51-3bad-4af6-9216-792f3b12714f)
 _Break mode: different color count down_
 ![image](https://github.com/minhtran365411/tomodo-reactjs/assets/60108497/6a027c1f-a591-4031-8474-62b8550a01e3)
