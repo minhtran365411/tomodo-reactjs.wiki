@@ -15,6 +15,7 @@ All creations, updates & deletions have a reload function so the interface chang
 
 _Creating A Task_
 ![image](https://github.com/minhtran365411/tomodo-reactjs/assets/60108497/df569266-66e5-43d5-8425-a12aee46f78c)
+![add-tasks](https://github.com/minhtran365411/tomodo-reactjs/assets/60108497/6beb363e-6186-42ec-90c4-7cb8472992d2)
 _Update A Task's Status_
 ![image](https://github.com/minhtran365411/tomodo-reactjs/assets/60108497/0c1ca73d-9268-4542-a07b-47969df534b6)
 _Delete A Task_
