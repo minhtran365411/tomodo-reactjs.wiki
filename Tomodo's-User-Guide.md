@@ -14,12 +14,10 @@ _All of the code are my work 100% except The Paramodo timer count down part whic
 All creations, updates & deletions have a reload function so the interface changes according to the database.
 
 _Creating A Task_
-![image](https://github.com/minhtran365411/tomodo-reactjs/assets/60108497/df569266-66e5-43d5-8425-a12aee46f78c)
 ![add-tasks](https://github.com/minhtran365411/tomodo-reactjs/assets/60108497/6beb363e-6186-42ec-90c4-7cb8472992d2)
-_Update A Task's Status_
-![image](https://github.com/minhtran365411/tomodo-reactjs/assets/60108497/0c1ca73d-9268-4542-a07b-47969df534b6)
-_Delete A Task_
-![image](https://github.com/minhtran365411/tomodo-reactjs/assets/60108497/9328f9c7-07cc-4e9e-821b-8b9729cc1794)
+_Update A Task's Status & Delete A Task_
+![update-status](https://github.com/minhtran365411/tomodo-reactjs/assets/60108497/63905a04-7f13-4578-a0da-4c9502eece40)
+
 
 **Sub-Tasks - CRUD**
 After implementing tasks & connecting to the database, I created a sub-task array in each task (with ID) in the model and pushed it to the database.
@@ -39,10 +37,14 @@ _Update sub-task status_
 _Update sub-task title_
 ![image](https://github.com/minhtran365411/tomodo-reactjs/assets/60108497/17cfb18e-7771-46dd-81fb-210ece8000db)
 ![image](https://github.com/minhtran365411/tomodo-reactjs/assets/60108497/f0c7250b-b31e-43a1-a518-c7832567a428)
+_Video indicating steps_
+![add-sub-tasks](https://github.com/minhtran365411/tomodo-reactjs/assets/60108497/a3897b94-38df-4456-a03d-9292e446a5ca)
 _Delete a sub-task_
 ![image](https://github.com/minhtran365411/tomodo-reactjs/assets/60108497/ded4ae97-ac7e-4c06-88d8-440342d6455f)
 _Indicator of chosen task and different sub-task being shown_
 ![image](https://github.com/minhtran365411/tomodo-reactjs/assets/60108497/7913fd26-98fb-4ea0-96ce-8abaa0e2139d)
+![delete-sub-task](https://github.com/minhtran365411/tomodo-reactjs/assets/60108497/af091d25-6d42-4874-a495-bd2027fe07bc)
+
 
 ### Paramodo 
 **Timer count down**
@@ -65,8 +67,11 @@ _Count down in work mode_
 ![image](https://github.com/minhtran365411/tomodo-reactjs/assets/60108497/ad747161-aadf-400e-9545-33a53e3bc926)
 _Pause/Play button and different lo-fi music video (I set work time to 1min to demonstrate to you)_
 ![image](https://github.com/minhtran365411/tomodo-reactjs/assets/60108497/9c8bbc51-3bad-4af6-9216-792f3b12714f)
+![paramodo](https://github.com/minhtran365411/tomodo-reactjs/assets/60108497/99840e58-8bef-4d9a-80b8-eec506364a15)
+
 _Break mode: different color count down_
 ![image](https://github.com/minhtran365411/tomodo-reactjs/assets/60108497/6a027c1f-a591-4031-8474-62b8550a01e3)
+![break](https://github.com/minhtran365411/tomodo-reactjs/assets/60108497/df7c79d7-9ff3-4a14-a940-55db174c5165)
 
 ### Homepage
 ![image](https://github.com/minhtran365411/tomodo-reactjs/assets/60108497/5f979aa7-8a11-4ed7-b8a5-6ec41d033193)
